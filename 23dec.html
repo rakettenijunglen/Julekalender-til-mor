@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>23. december</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#0d1b4d;
+    color:rgb(242, 95, 95);
+    font-family: 'Times New Roman', serif;
+    overflow:hidden;
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    max-width:800px;
+    margin:120px auto;
+    text-align:center;
+    background:rgba(255,255,255,0.1);
+    padding:40px;
+    border-radius:20px;
+}
+
+.snowflake{
+    position:fixed;
+    top:-20px;
+    color:white;
+    animation:snow linear infinite;
+}
+
+@keyframes snow{
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+a{
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❄️ 23. december ❄️</h1>
+
+<p>
+Lillejuleaften!!
+Lad sneen falde... men ikke for meget, vi skal også kunne flyve ind i mormor og morfars arme🎄🦌
+</p>
+
+<p>
+
+</p>
+
+<br>
+<a href="index.html">Tilbage til kalenderen</a>
+
+</div>
+
+<script>
+
+for(let i=0;i<100;i++){
+
+let snow=document.createElement("div");
+snow.className="snowflake";
+snow.innerHTML="❄";
+
+snow.style.left=Math.random()*100+"vw";
+snow.style.animationDuration=(5+Math.random()*8)+"s";
+snow.style.opacity=Math.random();
+
+document.body.appendChild(snow);
+
+}
+
+</script>
+
+</body>
+</html>
